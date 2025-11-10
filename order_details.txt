@@ -1,0 +1,14 @@
+Customer Name: Riya
+Products:
+ - Laptop: ₹55000.0
+ - Headphones: ₹2500.0
+ - Mouse: ₹800.0
+Total Bill: ₹52470.0
+-----------------------------
+Customer Name: Riya
+Products:
+ - Laptop: ₹55000.0
+ - Headphones: ₹2500.0
+ - Mouse: ₹800.0
+Total Bill: ₹52470.0
+-----------------------------
